@@ -23,9 +23,11 @@ texture = ExtResource("1_m5f5o")
 shape = SubResource("RectangleShape2D_m5f5o")
 
 [node name="duende" type="CharacterBody2D" parent="." unique_id=2035354921]
+position = Vector2(332, 226)
 motion_mode = 1
 script = ExtResource("2_2825s")
 mangueira_path = NodePath("../mangueira")
+speed = 1.0
 metadata/_edit_group_ = true
 
 [node name="spr_duende" type="Sprite2D" parent="duende" unique_id=1046544252]
